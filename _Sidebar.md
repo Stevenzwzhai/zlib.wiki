@@ -1,5 +1,5 @@
 # 接口列表
-1. formatMoney(date: number, deci: number)
+[formatMoney](https://github.com/Stevenzwzhai/zlib/wiki)1. formatMoney(date: number, deci: number)
 金额保留小数，第一个表示金额，第二个表示保留几位，默认是2
 2. clone(obj: any)
 浅拷贝数据
